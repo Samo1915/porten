@@ -1,0 +1,565 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  user-select: none;
+  font-family: sans-serif;
+  outline: none;
+  list-style: none;
+  text-decoration: none;
+  transition: all .35s;
+  scroll-behavior: smooth;
+}
+
+body {
+   overscroll-behavior: none;
+   background: #151515;
+}
+
+p, span {
+   font-family: "Montserrat", sans-serif;
+   font-optical-sizing: auto;
+   font-weight: 400;
+   font-style: normal;
+}
+
+h2, h3, h4, h5, h6 {
+   font-family: "Aboreto", system-ui;
+   font-weight: 400;
+   font-style: normal;
+}
+
+h3 {
+   font-size: 40px;
+}
+
+h4 {
+   font-size: 25px;
+}
+
+.logo {
+   font-family: "Stick No Bills", sans-serif;
+   font-optical-sizing: auto;
+   font-weight: 500;
+   font-style: normal;
+}
+
+.logoNav > a {
+   font-family: "Stick No Bills", sans-serif;
+   letter-spacing: 6px;
+   font-size: 50px;
+}
+
+.logoMain {
+   font-size: 65px;
+}
+
+.logoUndertext {
+   font-family: "Bodoni Moda", serif;
+   font-optical-sizing: auto;
+   font-weight: 700;
+   font-style: normal;
+   font-size: 28px;
+   text-transform: uppercase;
+}
+
+a, button {
+   cursor: pointer;
+   color: #fff;
+}
+
+#burger {
+   display: none;
+}
+
+.center {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.between {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.column {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+section {
+  width: 1350px;
+}
+
+nav {
+  background: #151515;
+  color: white;
+
+   ul {
+      li {
+         a {
+            text-transform: uppercase;
+            display: inline-block;
+            padding: 35px 25px;
+         }
+
+         a:hover {
+            background: #202020;
+         }
+      } 
+   }
+}
+
+.bigImage {
+   min-height: 800px;
+   background: url("img/bigImage.png");
+   background-size: cover;
+   background-position: center;
+   color: white;
+   text-align: center;
+   gap: 100px;
+
+   .square {
+      padding: 69px 63px;
+      border: 2px solid white;
+      gap: 15px;
+
+    img {
+      width: 100%;
+    }
+
+    .line {
+      width: 100%;
+      border: 2px solid white;
+    }
+   }
+
+   p {
+      width: 850px;
+      line-height: 30px;
+      font-size: 20px;
+      color: #e5e5e5;
+   }
+}
+
+.blackSection {
+   background: #000;
+   color: #fff;
+}
+
+.carcas {
+   width: 1900px;
+   display: flex;
+   justify-content: center;
+   align-content: center;
+   flex-wrap: wrap;
+}
+
+.detailsB {
+   width: 55%;
+   height: 650px;
+   gap: 50px;
+
+   .line {
+      border: 1px solid white;
+      width: 175px;
+   }
+}
+
+.detailsS {
+   width: 45%;
+   height: 650px;
+   background: url("img/smoking.png");
+   background-size: cover;
+   background-position: center;
+}
+
+.detailsS, .detailsB {
+   button {
+      padding: 15px 50px;
+      background: transparent;
+      cursor: pointer;
+      color: white;
+      border: 1px solid white;
+      text-transform: uppercase;
+      font-size: 20px;
+      letter-spacing: 2px;
+      transition: .5s;
+   }
+
+   button:hover {
+      color: #000;
+      background: #fff;
+   }
+}
+
+.seasonWatches {
+   display: flex;
+
+   .watches {
+      width: 200px;
+      height: 270px;
+      margin: 15px;
+      text-align: center;
+   
+      img {
+         display: inline-block;
+         width: 100%;
+         height: 100%;
+         background: #202020;
+         transition: .5s ease;
+      }
+
+      img:hover {
+         transform: scale(1.2) translateY(-25px);
+         background: #3d3b3b;
+      }
+
+      p, .price {
+         font-size: 20px;
+         margin-top: 8px;
+      }
+
+      .price {
+         letter-spacing: 3px;
+         font-weight: bold;
+      }
+   }
+
+}
+
+.detailsS:nth-of-type(2) {
+   background: url("img/boy.png");
+   background-size: cover;
+   background-position: center;
+   padding: 100px;
+   gap: 25px;
+
+   .line {
+      width: 175px;
+      border: 1px solid white;
+   }
+}
+
+.detailsB:nth-last-child(1) {
+   gap: 35px;
+   text-align: center;
+
+   p { 
+      width: 580px;
+      font-size: 17px;
+      line-height: 35px;
+      margin: 25px 0;
+   }
+}
+
+.newIncome {
+   padding: 55px 0 135px;
+   display: flex;
+   flex-direction: column;
+   justify-content: center;
+   align-items: center;
+   gap: 50px;
+   background: #000;
+   color: white;
+   padding-bottom: 150px;
+
+   .newIncomeWatch {
+      flex-wrap: wrap;
+      justify-content: space-between;
+      max-width: 1100px;
+      width: fit-content;
+      margin: 0 auto;
+      gap: 100px 0;
+   }
+}
+ 
+.line {
+   width: 175px;
+   border: 1px solid silver;
+}
+
+.brendBox {
+   gap: 50px;
+   color: white;
+   padding: 75px 0;
+   background: #151515;
+}
+
+.forLogoBrendsBox {
+   width: 1200px;
+   display: flex;
+   justify-content: center;
+ 
+   li {
+      width: 320px;
+      height: 200px;
+
+      img {
+         width: 100%;
+         height: 100%;
+         object-fit: contain;
+      }
+   }
+}
+
+.aboutUsSection {
+   background: url("img/lastBG.png");
+   background-size: cover;
+   background-position: center;
+   padding: 100px 0;
+}
+ 
+.section {
+   gap: 50px;
+   align-items: flex-start;
+}
+ 
+.aboutUs {
+   width: 400px;
+   color: white;
+
+   h4 {
+      margin-bottom: 20px;
+   }
+
+   p {
+      word-spacing: 3px;
+      letter-spacing: 2px;
+   }
+
+   .buttons {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 15px 25px;
+   }
+
+   .buttons > button {
+      padding: 10px;
+      background: #0F0F0F;
+      color: white;
+      font-size: 18px;
+      text-transform: uppercase;
+      border: none;
+      letter-spacing: 2px;
+   }
+
+   .form {
+      margin-top: 20px;
+
+      .email {
+         padding: 10px 15px;
+         width: 220px;
+         background: #6E6E6E;
+         font-size: 16px;
+         border: 1px solid #000;
+      }
+
+      .email:focus {
+         border: 1px solid #fff;
+      }
+
+      .email::placeholder {
+         color: #d1cbcb;
+      }
+
+      .formButton {
+         padding: 10px;
+         background: #0F0F0F;
+         color: white;
+         font-size: 18px;
+         text-transform: uppercase;
+      }
+   }
+}
+
+.scroll-top {
+   position: fixed;
+   right: 2%;
+   bottom: 5%;
+   width: 50px;
+   height: 50px;
+   border: none;
+   background: #454545;
+   color: #fff;
+   opacity: 0;
+   transition: all 0.3s ease;
+   cursor: pointer;
+}
+
+.scroll-top.show {
+   opacity: 1;
+}
+
+/* ========= Modal Window ========= */
+
+/* Кнопка відкриття */
+#openModal {
+   padding: 12px 24px;
+   background: #667eea;
+   color: white;
+   border: none;
+   border-radius: 8px;
+   font-size: 16px;
+   cursor: pointer;
+   transition: background 0.3s;
+}
+
+#openModal:hover {
+   background: #5568d3;
+}
+
+/* Модальне вікно */
+#modal {
+   position: fixed;
+   top: 0;
+   left: 0;
+   width: 100%;
+   height: 100%;
+   z-index: 1000;
+}
+
+/* Оверлей (затемнення фону) */
+.modal-overlay {
+   position: absolute;
+   top: 0;
+   left: 0;
+   width: 100%;
+   height: 100%;
+   background: rgba(0, 0, 0, 0.6);
+   display: flex;
+   justify-content: center;
+   align-items: center;
+   backdrop-filter: blur(4px);
+}
+
+/* Контент модалки */
+.modal-content {
+   background: white;
+   border-radius: 16px;
+   padding: 30px;
+   max-width: 500px;
+   width: 90%;
+   max-height: 80vh;
+   overflow-y: auto;
+   box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+   position: relative;
+   animation: modalSlideIn 0.3s ease-out;
+}
+
+@keyframes modalSlideIn {
+   from {
+         transform: translateY(-50px);
+         opacity: 0;
+   }
+   to {
+         transform: translateY(0);
+         opacity: 1;
+   }
+}
+
+/* Кнопка закриття (×) */
+#closeModal {
+   position: absolute;
+   top: 15px;
+   right: 15px;
+   background: transparent;
+   border: none;
+   font-size: 32px;
+   color: #999;
+   cursor: pointer;
+   line-height: 1;
+   width: 40px;
+   height: 40px;
+   display: flex;
+   align-items: center;
+   justify-content: center;
+   border-radius: 50%;
+   transition: all 0.3s;
+}
+
+#closeModal:hover {
+   background: #f0f0f0;
+   color: #333;
+   transform: rotate(90deg);
+}
+
+/* Заголовок */
+.modal-content h2 {
+   margin-bottom: 20px;
+   color: #333;
+   font-size: 24px;
+   padding-right: 30px;
+}
+
+/* Текст */
+.modal-content p {
+   color: #666;
+   line-height: 1.6;
+   margin-bottom: 25px;
+   font-size: 15px;
+}
+
+/* Кнопка підтвердження */
+#confirmBtn {
+   padding: 12px 30px;
+   background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+   color: white;
+   border: none;
+   border-radius: 8px;
+   font-size: 16px;
+   font-weight: 600;
+   cursor: pointer;
+   transition: transform 0.2s, box-shadow 0.2s;
+   width: 100%;
+}
+
+#confirmBtn:hover {
+   transform: translateY(-2px);
+   box-shadow: 0 6px 20px rgba(102, 126, 234, 0.4);
+}
+
+#confirmBtn:active {
+   transform: translateY(0);
+}
+
+/* Адаптивність */
+@media (max-width: 600px) {
+   .modal-content {
+         padding: 20px;
+         border-radius: 12px;
+   }
+
+   .modal-content h2 {
+         font-size: 20px;
+   }
+
+   #closeModal {
+         font-size: 28px;
+         width: 35px;
+         height: 35px;
+   }
+}
+
+.modal-content::-webkit-scrollbar {
+   width: 8px;
+}
+
+.modal-content::-webkit-scrollbar-track {
+   background: #f1f1f1;
+   border-radius: 10px;
+}
+
+.modal-content::-webkit-scrollbar-thumb {
+   background: #888;
+   border-radius: 10px;
+}
+
+.modal-content::-webkit-scrollbar-thumb:hover {
+   background: #555;
+}
+/* ================= */

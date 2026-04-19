@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+   <meta charset="UTF-8">
+   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+   <link rel="stylesheet" href="style.css" />
+   <link rel="stylesheet" href="adaptive.css" />
+   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+   <link rel="preconnect" href="https://fonts.googleapis.com">
+   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+   <link href="https://fonts.googleapis.com/css2?family=Stick+No+Bills:wght@500&display=swap" rel="stylesheet" />
+   <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,700&display=swap"
+      rel="stylesheet" />
+   <link href="https://fonts.googleapis.com/css2?family=Aboreto&display=swap" rel="stylesheet" />
+   <link href="https://fonts.googleapis.com/css2?family=Montserrat&display=swap" rel="stylesheet" />
+   <title>PORTEN</title>
+</head>
+
+<body>
+   <nav class="nav center">
+      <section class="between">
+         <h2 class="logo logoNav">
+            <a href="#">PORTEN</a>
+         </h2>
+         <a href="#"><i class="fa fa-bars" id="burger" aria-hidden="true"></i></a>
+         <ul class="navMenu center">
+            <li>
+               <a href="#">favorite</a>
+            </li>
+            <li>
+               <a href="#catalog">new</a>
+            </li>
+            <li>
+               <a href="#ourBrands">our brands</a>
+            </li>
+            <li>
+               <a href="#">private room</a>
+            </li>
+            <li>
+               <a href="#">settings</a>
+            </li>
+            <li>
+               <a href="#">
+                  <i class="fa fa-cart-plus" aria-hidden="true"></i>
+               </a>
+            </li>
+            <li>
+               <a href="#catalog" id="filter">
+                  <i class="fa fa-search" aria-hidden="true"></i>
+               </a>
+            </li>
+         </ul>
+      </section>
+      <select id="currency">
+         <option value="USD">Долар $</option>
+         <option value="EUR">Євро €</option>
+         <option selected="selected" value="GBP">Фунт £</option>
+         <option value="UAH">Гривня ₴</option>
+      </select>
+   </nav>
+   <div class="bigImage column">
+      <div class="square column">
+         <h3 class="logo logoMain">PORTEN</h3>
+         <div class="line"></div>
+         <h3 class="logoUndertext">gallery</h3>
+      </div>
+      <p>
+         In a world of mass production, we preserve the sacred art of watchmaking. Master craftsmen spend over 200 hours
+         assembling each complication, testing every component under extreme conditions. Our limited editions feature
+         Guilloché dials, luminescent Super-LumiNova coatings, and micro-rotor automatic movements. This is more than
+         ownership—it's stewardship of a tradition that celebrates human achievement and the beautiful persistence of
+         mechanical wonder.
+      </p>
+   </div>
+
+   <div class="blackSection center">
+      <div class="carcas">
+         <div class="detailsB column">
+            <h3>season 2020/25 </h3>
+            <div class="line"></div>
+            <ul id="premiumWatches" class="seasonWatches">
+               <!-- <li class="watches">
+                  <img data-v-c91ac8e8="" alt="Royal Oak" src="https://dynamicmedia.audemarspiguet.com/is/image/audemarspiguet/standup-1259?fmt=avif-alpha&amp;dpr=off" loading="lazy" />
+                  <p>Royal Oak</p>
+                  <p class="price">16500 $</p>
+               </li>
+               <li class="watches">
+                  <img data-v-c91ac8e8="" alt="Royal Oak" src="https://dynamicmedia.audemarspiguet.com/is/image/audemarspiguet/standup-1034?fmt=avif-alpha&dpr=off" loading="lazy" />
+                  <p>Code 11.59</p>
+                  <p class="price">13000 $</p>
+               </li>
+               <li class="watches">
+                  <img data-v-c91ac8e8="" alt="Royal Oak" src="https://dynamicmedia.audemarspiguet.com/is/image/audemarspiguet/standup-833?fmt=avif-alpha&dpr=off" loading="lazy" />
+                  <p>Royal Oak Concept</p>
+                  <p class="price">15000 $</p>
+               </li> -->
+            </ul>
+         </div>
+         <div class="detailsS column">
+            <h3>new collection</h3>
+            <div class="line"></div>
+            <button>catalog</button>
+         </div>
+         <div class="detailsS forResp"></div>
+         <div class="detailsB column">
+            <h3>collection 2022</h3>
+            <div class="line"></div>
+            <p>
+               Larem ipsum dolor sit amet, consectetur adipiscing elit. Non rutrum omare ut hatitant dui arcu. Sagittis
+               amet nunc ut neque quis hartu. Vivamus vestibulum nisi et venenatis sed sortesque magna consectetur Amet
+               convallis quis gravida facilis vulputate. Faucibus facitisi habitance pum interdum dictum aliquet. Velit
+               quis ullamcorper pulvinar nulla malesuada integer. Aenean praesent viverra nulla nullam nataque volutpat
+               curabitur aucts Viverra viverra ullamcorper scelerisque risus dignissim egestas id anquam a aliquam
+               egestas lee orci phaneta sed diam
+            </p>
+            <button>see collection</button>
+         </div>
+      </div>
+   </div>
+   <div class="newIncome center" id="catalog">
+      <h3>new income</h3>
+      <div class="line"></div>
+      <form id="calc-form">
+         <label>
+            min price:
+            <input type="number" id="num1" required />
+         </label>
+
+         <label>
+            max price:
+            <input type="number" id="num2" required />
+         </label>
+         <label>
+            Категорія:
+            <select id="category" required>
+               <option value="">Оберіть категорію</option>
+               <option value="standrt">Стандартні</option>
+               <option value="premium">Преміум</option>
+            </select>
+         </label>
+         <button type="submit">filter</button>
+         <button type="reset">reset</button>
+      </form>
+
+      <p id="result"></p>
+      <ul class="newIncomeWatch seasonWatches" id="catalogOfWatch">
+         <!-- <li class="watches">
+            <img data-v-c91ac8e8="" alt="Royal Oak" src="https://dynamicmedia.audemarspiguet.com/is/image/audemarspiguet/standup-1259?fmt=avif-alpha&amp;dpr=off" loading="lazy" />
+            <p>Royal Oak</p>
+            <p class="price">16500 $</p>
+         </li>
+         <li class="watches">
+            <img data-v-c91ac8e8="" alt="Royal Oak" src="https://dynamicmedia.audemarspiguet.com/is/image/audemarspiguet/standup-1034?fmt=avif-alpha&dpr=off" loading="lazy" />
+            <p>Code 11.59</p>
+            <p class="price">13000 $</p>
+         </li>
+         <li class="watches">
+            <img data-v-c91ac8e8="" alt="Royal Oak" src="https://dynamicmedia.audemarspiguet.com/is/image/audemarspiguet/standup-833?fmt=avif-alpha&dpr=off" loading="lazy" />
+            <p>Royal Oak Concept</p>
+            <p class="price">15000 $</p>
+         </li>
+         <li class="watches">
+            <img data-v-c91ac8e8="" alt="Royal Oak" src="https://dynamicmedia.audemarspiguet.com/is/image/audemarspiguet/standup-1259?fmt=avif-alpha&amp;dpr=off" loading="lazy" />
+            <p>Royal Oak</p>
+            <p class="price">16500 $</p>
+         </li>
+         <li class="watches">
+            <img data-v-c91ac8e8="" alt="Royal Oak" src="https://dynamicmedia.audemarspiguet.com/is/image/audemarspiguet/standup-1034?fmt=avif-alpha&dpr=off" loading="lazy" />
+            <p>Code 11.59</p>
+            <p class="price">13000 $</p>
+         </li>
+         <li class="watches">
+            <img data-v-c91ac8e8="" alt="Royal Oak" src="https://dynamicmedia.audemarspiguet.com/is/image/audemarspiguet/standup-833?fmt=avif-alpha&dpr=off" loading="lazy" />
+            <p>Royal Oak Concept</p>
+            <p class="price">15000 $</p>
+         </li>
+         <li class="watches">
+            <img data-v-c91ac8e8="" alt="Royal Oak" src="https://dynamicmedia.audemarspiguet.com/is/image/audemarspiguet/standup-1259?fmt=avif-alpha&amp;dpr=off" loading="lazy" />
+            <p>Royal Oak</p>
+            <p class="price">16500 $</p>
+         </li>
+         <li class="watches">
+            <img data-v-c91ac8e8="" alt="Royal Oak" src="https://dynamicmedia.audemarspiguet.com/is/image/audemarspiguet/standup-1034?fmt=avif-alpha&dpr=off" loading="lazy" />
+            <p>Code 11.59</p>
+            <p class="price">13000 $</p>
+         </li> -->
+      </ul>
+   </div>
+
+   <div class="brendBox center column" id="ourBrands">
+      <h3>our brands</h3>
+      <ul class="forLogoBrendsBox">
+         <li>
+            <img src="img/hublot.png" alt="Hublot" />
+         </li>
+         <li>
+            <img src="img/audemars-piguet.png" alt="Audemars Piguet" />
+         </li>
+         <li>
+            <img src="img/rolex.png" alt="Cartier" />
+         </li>
+         <li>
+            <img src="img/patek-philippe.png" alt="Patek Philippe" />
+         </li>
+      </ul>
+   </div>
+   <div class="aboutUsSection center">
+      <section class="section center">
+         <div class="aboutUs">
+            <h4>about us</h4>
+            <p>
+               Born from innovation yet rooted in tradition, PORTEN bridges heritage craftsmanship with modern
+               sophistication. Our design philosophy embraces clean lines, balanced proportions, and versatile elegance
+               suitable for both boardrooms and adventures. We pioneer new materials like ceramic bezels and titanium
+               cases while maintaining classic Swiss movement reliability. Each collection tells a unique story through
+               its design language—whether featuring Guilloché dials, micro-rotor mechanisms, or exhibition casebacks
+               revealing mechanical artistry. PORTEN creates companions for life's journey, blending technical mastery
+               with timeless aesthetic appeal.
+            </p>
+         </div>
+         <div class="aboutUs">
+            <h4>categories</h4>
+            <div class="buttons">
+               <button>watch</button>
+               <button>bracelets</button>
+               <button>belts</button>
+               <button>jewelry</button>
+               <button>cufflinks</button>
+            </div>
+         </div>
+         <div class="aboutUs">
+            <h4>newsletters</h4>
+            <p>
+               Lorem ipsum dolor sit amet consectetur adipisicing elit. Eum ipsum commodi facere praesentium enim
+               cupiditate laborum voluptas ducimus explicabo deserunt?
+            </p>
+            <form class="form">
+               <input class="email" type="email" placeholder="E-mail" />
+               <button class="formButton">subscribe</button>
+            </form>
+         </div>
+      </section>
+   </div>
+
+   <button id="scrollToTop" class="scroll-top center">
+      <i class="fa fa-arrow-up" aria-hidden="true"></i>
+   </button>
+
+
+   <!-- Кнопка для відкриття модалки --> 
+   <button id="openModal">Відкрити модалку</button> 
+   <!-- Модальне вікно -->
+   <div id="modal" style="display: none;">
+      <div class="modal-overlay">
+         <div class="modal-content">
+            <button id="closeModal">×</button> 
+            <h2>Заголовок модалки</h2>
+            <p>Це контент модального вікна. Тут може бути будь-що.</p>
+            <button id="confirmBtn">Підтвердити</button> 
+         </div> 
+      </div> 
+   </div>
+
+
+   <script type="module" src="./data.js"></script>
+   <script type="module" src="./script.js"></script>
+   <script type="module" src="./forms.js"></script>
+   <script type="module" src="./scrollToTop.js"></script>
+   <script type="module" src="./modal.js"></script>
+   <script type="module" src="./api.js"></script>
+
+</body>
+
+</html>
+
+
+<!-- https://dynamicmedia.audemarspiguet.com/is/image/audemarspiguet/standup-719?fmt=avif-alpha&dpr=off -->

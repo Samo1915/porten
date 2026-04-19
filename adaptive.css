@@ -1,0 +1,150 @@
+/* @media screen and (max-width: 1700px) {
+   .blockForWatch>.block {
+      img {
+         padding: 15px;
+      }
+   }
+} */
+
+@media screen and (max-width: 1500px) {
+   section {
+      width: 1200px;
+   }
+
+   nav {
+      & ul {
+         li {
+            padding: 35px 15px;
+            font-size: 12px;
+         }
+      }
+   }
+
+   .carcas {
+      gap: 150px 0;
+   }
+
+   .forResp {
+      width: 1200px;
+      background-size: cover !important;
+   }
+
+   .blockForWatch {
+      width: 90%;
+   }
+   
+
+   .blockForWatch>.block {
+      gap: 25px;
+      display: flex;
+      flex-direction: column;
+      font-size: 20px;
+
+      /* img {
+         padding: 35px;
+      } */
+   }
+}
+
+@media screen and (max-width: 1230px) {
+   section {
+      width: 90%;
+   }
+
+   .bigImage {
+      & .square {
+         padding: 80px 35px;
+
+         img {
+            width: 80%;
+         }
+      }
+
+      p {
+         width: 770px;
+         font-size: 15px;
+      }
+   }
+
+   .catalog {
+      .watchBox {
+         gap: 40px 0;
+         width: 560px;
+      }
+   }
+
+   .carcas {
+      width: 900px !important;
+      gap: 100px !important;
+   }
+
+   .blockForWatch > .block {
+      font-size: 18px;
+
+      img {
+         padding: 20px 10px;
+      }
+   }
+
+   .forLogoBrendsBox {
+      width: 50%;
+      flex-wrap: wrap;
+   }
+
+
+   .aboutUsSection {
+      background-position: 60%;
+      background-repeat: no-repeat;
+      background-size: cover;
+
+      .section {
+         flex-direction: column;
+         align-items: center;
+
+         .aboutUs {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+
+            .buttons {
+               justify-content: center;
+            }
+         }
+     }
+   }
+}
+
+@media screen and (max-width: 950px) {
+   #burger {
+      display: block;
+   }
+
+   .nav {
+      height: 60px;
+   }
+
+   .nav > section > .navMenu {
+      display: none;
+   }
+
+   .blockForWatch > .block {
+      font-size: 16px;
+
+      img {
+         padding: 15px 0;
+      }
+   }
+
+   .forResp {
+      width: 760px;
+   }
+}
+
+@media screen and (max-width: 790px) {
+   .bigImage {
+      p {
+         width: 632px;
+         font-size: 12px;
+      }
+   }
+}
